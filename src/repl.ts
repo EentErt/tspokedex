@@ -24,7 +24,7 @@ async function parseInput(state: State, args: string[]) {
     if (state.commands[args[0]] === undefined) {
         console.log("unknown command");
     } else {
-        await state.commands[args[0]].callback(state);
+        await state.commands[args[0]].callback(state, args[1]);
     }
 }
 

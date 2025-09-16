@@ -21,7 +21,7 @@ async function parseInput(state, args) {
         console.log("unknown command");
     }
     else {
-        await state.commands[args[0]].callback(state);
+        await state.commands[args[0]].callback(state, args[1]);
     }
 }
 export function cleanInput(input) {
